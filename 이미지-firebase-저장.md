@@ -31,7 +31,7 @@
 
 
 ***
-## useEffect 로 profileImageUrl state 변경 시 /api/v1/profile/img 로 우리 서버에 프로필 이미지 저장
+## useEffect 로 profileImageUrl state 변경 시 /api/v1/profile/img 로 서버DB 에 프로필 이미지 저장
 ![firebase_5](https://github.com/user-attachments/assets/e5cc9bc7-384e-42ac-8559-925a31ed007b)
 
 ***
